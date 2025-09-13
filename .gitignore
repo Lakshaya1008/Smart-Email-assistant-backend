@@ -1,0 +1,14 @@
+﻿# Ignore build outputs
+target/
+*.jar
+
+# IDE files
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
